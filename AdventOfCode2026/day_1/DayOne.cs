@@ -1,11 +1,11 @@
 ﻿namespace AdventOfCode2026.day_1;
 
-public class DayOne
+public class DayOne : IRunner
 {
     private List<DayOneEntry> _entries = new List<DayOneEntry>();
 
 
-    public void getMostCommonMultiplied()
+    public void Run()
     {
         
         List<int> rawData = Input.Data;

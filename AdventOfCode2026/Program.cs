@@ -1,4 +1,6 @@
-﻿using AdventOfCode2026.day_1;
+﻿using AdventOfCode2026;
+using AdventOfCode2026.day_1;
+using AdventOfCode2026.day_2;
 
-DayOne dayOne = new DayOne();
-dayOne.getMostCommonMultiplied();
+IRunner runner = new DayTwo();
+runner.Run();
